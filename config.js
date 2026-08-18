@@ -4,7 +4,7 @@ window.LP_CONFIG = {
   destino: 'https://link.arenaaffiliates.com.br/N2VX66U',
 
   // Odd em destaque no card. Deixe '' pra esconder a caixinha.
-  odd: '12.40',
+  odd: '113',
 
   // Texto do botão
   textoBotao: 'Abrir bilhete agora',
