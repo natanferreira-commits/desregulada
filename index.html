@@ -203,6 +203,16 @@ src="https://www.facebook.com/tr?id=23904277939190271&ev=PageView&noscript=1"
   if (cfg.textoBotao) cta.textContent = cfg.textoBotao;
   if (cfg.novaAba) cta.target = '_blank';
 
+  // Lead = clique no CTA (é o evento que o Meta usa pra otimizar).
+  // Na mesma aba a navegação pode cortar o disparo, então segura 250ms.
+  cta.addEventListener('click', function (e) {
+    if (typeof fbq !== 'function') return;          // bloqueado por adblock: segue o clique normal
+    if (cta.target === '_blank') { fbq('track', 'Lead'); return; }
+    e.preventDefault();
+    fbq('track', 'Lead');
+    setTimeout(function () { location.href = cta.href; }, 250);
+  });
+
   var fill = document.getElementById('fill');
   var pct = document.getElementById('pct');
   var steps = document.querySelectorAll('.step');
