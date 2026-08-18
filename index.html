@@ -232,13 +232,22 @@ src="https://www.facebook.com/tr?id=23904277939190271&ev=PageView&noscript=1"
     else setTimeout(liberar, 320);
   }
 
+  var liberado = false;
   function liberar() {
+    if (liberado) return;
+    liberado = true;
+    clearTimeout(backstop);
     document.getElementById('loading').style.display = 'none';
     document.getElementById('done').classList.add('show');
     if (cfg.redirecionarSozinho) {
       setTimeout(function () { location.href = destino; }, cfg.redirecionarAposMs || 1500);
     }
   }
+
+  // requestAnimationFrame não roda com a aba em segundo plano: se a página
+  // carregar escondida (preload de webview), o loading ficaria travado em 0%.
+  // Esse backstop garante que o botão sempre aparece.
+  var backstop = setTimeout(liberar, duracao + 2500);
 
   requestAnimationFrame(frame);
 })();
