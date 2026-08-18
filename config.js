@@ -1,7 +1,7 @@
 // Único arquivo que você mexe pra cada campanha / afiliado.
 window.LP_CONFIG = {
   // Link do bilhete / casa (o que NÃO vai direto no tráfego)
-  destino: 'https://COLOQUE-AQUI-O-LINK-DO-BILHETE',
+  destino: 'https://link.arenaaffiliates.com.br/N2VX66U',
 
   // Odd em destaque no card. Deixe '' pra esconder a caixinha.
   odd: '12.40',
