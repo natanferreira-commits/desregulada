@@ -1,7 +1,7 @@
 # LP Odd Desregulada
 
 Página-ponte pra tráfego pago: em vez de mandar o clique direto pro link da casa, o anúncio aponta pra cá.
-A página mostra o texto em destaque, roda um loading rápido e "libera" o botão que leva pro bilhete.
+A página mostra o texto em destaque e o botão já "liberado" que leva pro bilhete.
 
 HTML/CSS/JS puro — sem build, sem dependência. Deploy direto na Vercel (Framework Preset: **Other**).
 
@@ -25,7 +25,6 @@ Outras opções:
 |---|---|
 | `titulo` | Headline (aceita HTML; `<span class="hl">` deixa o trecho verde) |
 | `textoBotao` | Texto do CTA |
-| `duracaoMs` | Tempo do loading (padrão 2600ms) |
 | `novaAba` | `true` abre a casa em nova aba |
 | `repassarParametros` | Repassa `utm_*`, `fbclid` etc. da LP pro link da casa |
 | `redirecionarSozinho` | Redireciona sem esperar o clique (bom pra testar) |

@@ -10,10 +10,7 @@ window.LP_CONFIG = {
   textoBotao: 'Abrir bilhete agora',
 
   // Título (aceita HTML; use <span class="hl">...</span> pra destacar em verde)
-  titulo: 'Seu bilhete com <span class="hl">odd fora da curva</span> está sendo liberado',
-
-  // Duração da animação de loading (ms)
-  duracaoMs: 2600,
+  titulo: 'Seu bilhete com <span class="hl">odd fora da curva</span> está liberado',
 
   // Abrir a casa em nova aba (false = mesma aba, melhor pra mobile)
   novaAba: false,
